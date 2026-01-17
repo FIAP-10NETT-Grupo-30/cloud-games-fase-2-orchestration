@@ -6,10 +6,10 @@ Documento com os principais fluxos do sistema, descrevendo as etapas, caminhos f
 
 ## Sumário
 
-- [Autenticação e Autorização](./Fluxos/Autenticacao-e-Autorizacao.md)
-- [Administração de Usuários](./Fluxos/Administracao-de-Usuarios.md)
-- [Gerenciamento de Jogos](./Fluxos/Gerenciamento-de-Jogos.md)
-- [Gerenciamento de Pedidos](./Fluxos/Gerenciamento-de-Pedidos.md)
+- [Autenticação e Autorização](./Autenticacao-e-Autorizacao.md)
+- [Administração de Usuários](./Administracao-de-Usuarios.md)
+- [Gerenciamento de Jogos](./Gerenciamento-de-Jogos.md)
+- [Gerenciamento de Pedidos](./Gerenciamento-de-Pedidos.md)
 
 ---
 
