@@ -1,6 +1,11 @@
-# Kubernetes
+# Como rodar o projeto com Kubernetes
 
-Este documento descreve as configurações e detalhes relacionados à orquestração de containers utilizando Kubernetes para a aplicação de microsserviços desenvolvida na Fase 2 do Tech Challenge da FIAP.
+## Pré-requisitos
+
+- Git instalado na sua máquina. Você pode baixar o Git [aqui](https://git-scm.com/downloads).
+- Docker instalado na sua máquina. Você pode baixar o Docker [aqui](https://www.docker.com/get-started).
+  - Note que o Docker Desktop já vem com o Kubernetes integrado, então você pode utilizá-lo para rodar o cluster localmente.
+- DBeaver ou outro cliente de banco de dados compatível com SQL Server. Você pode baixar o DBeaver [aqui](https://dbeaver.io/download/).
 
 ## Índice
 - Configurações
@@ -9,16 +14,15 @@ Este documento descreve as configurações e detalhes relacionados à orquestra�
   - [RabbitMQ](./RABBITMQ.md)
   - [Loki](./LOKI.md)
   - [Grafana](./GRAFANA.md)
-- [Comandos Úteis](#comandos-uteis)
+- [Comandos úteis](#comandos-uteis)
 
 > Atenção! 
-> 
+>
 > Os manifestos de secrets `k8s\*-secret.yaml` não estão incluídos no repositório (e é ignorado pelo `.gitignore`) por conter informações sensíveis, como senhas.
-> 
-> Você pode copiar o seu respectivo arquivo de exemplo `k8s\templates\*-secret.yaml` e ajustar os valores.
+>
+> Você pode copiar o seu respectivo arquivo de exemplo `k8s\templates\\*-secret.yaml` e ajustar os valores.
 
-<a id="comandos-uteis"></a>
-### Comandos Úteis
+### Comandos úteis
 
 - Aplicar todos os manifestos (na ordem correta):
   ```bash
