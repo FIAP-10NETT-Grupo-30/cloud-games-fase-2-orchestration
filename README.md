@@ -1,3 +1,7 @@
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
+
 # Tech Challenge - FIAP Cloud Games - 10NETT - Grupo 30 - Fase 2
 
 ## Sumário 📝
@@ -11,6 +15,28 @@
   - [com Kubernetes](./docs/Kubernetes/README.md)
 - [Estrutura de pastas de cada repositório](#estrutura-de-pastas-de-cada-repositorio)
 - [Como Adicionar migrações e atualizar banco de dados](#como-adicionar-migracoes-e-atualizar-banco-de-dados)
+
+---
+
+<a id="sobre-o-projeto"></a>
+
+## 🎯 Sobre o Projeto
+
+Este repositório é responsável pela orquestração de todos os microsserviços da plataforma FIAP Cloud Games (FCG) desenvolvida na Fase 2 do Tech Challenge. 
+A aplicação evoluiu de uma **arquitetura monolítica** para uma **arquitetura de microsserviços orientada a eventos**, composta por:
+
+| Microsserviço | Repositório | Responsabilidade |
+|--------------|-------------|------------------|
+| **Users API** | [cloud-games-fase-2-users](https://github.com/FIAP-10NETT-Grupo-30/cloud-games-fase-2-users) | Cadastro, autenticação (JWT) e autorização |
+| **Catalog API** | [cloud-games-fase-2-catalog](https://github.com/FIAP-10NETT-Grupo-30/cloud-games-fase-2-catalog) | CRUD de jogos e fluxo de compra |
+| **Payments Worker** | [cloud-games-fase-2-payments](https://github.com/FIAP-10NETT-Grupo-30/cloud-games-fase-2-payments) | Processamento de pagamentos |
+| **Notifications Worker** | [cloud-games-fase-2-notifications](https://github.com/FIAP-10NETT-Grupo-30/cloud-games-fase-2-notifications) | Envio de notificações por e-mail |
+
+**Infraestrutura:**
+
+- **SQL Server**:  3 bancos de dados isolados (Users, Catalog, Payments)
+- **RabbitMQ**:  Comunicação assíncrona via eventos
+- **Loki + Grafana**: Agregação e visualização de logs
 
 ---
 
