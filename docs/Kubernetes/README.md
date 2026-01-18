@@ -44,6 +44,24 @@
   kubectl apply -f k8s/grafana-deployment.yaml
   ```
 
+ - Opção 2: Usar script automatizado
+
+   Para aplicar todos os manifestos de uma vez: 
+    ```bash
+    # Aplicar todos os manifestos
+    .\scripts\k8s-apply-all.ps1
+    
+    # Ou sem aguardar pods ficarem prontos
+    .\scripts\k8s-apply-all.ps1 -SkipWait
+    ```
+
+    Para remover todos os recursos:
+    
+    ```bash
+    # Remover todos os recursos
+    .\scripts\k8s-delete-all.ps1
+    ```
+
 - Verificar serviços:
   ```bash
   kubectl get services -n fcg-infra
